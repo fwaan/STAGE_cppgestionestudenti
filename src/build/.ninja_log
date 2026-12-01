@@ -1,0 +1,5 @@
+# ninja log v7
+26	715	8178255705751048	CMakeFiles/gestione_studenti.dir/cpp/Studente.cpp.obj	c8326c0bdd57a9b1
+2	1255	8178255705495439	CMakeFiles/gestione_studenti.dir/main.cpp.obj	ee4f11c1bc594675
+13	1597	8178255705616096	CMakeFiles/gestione_studenti.dir/cpp/GestioneStudenti.cpp.obj	553727dfae4a5d81
+1597	2015	8178255721470162	gestione_studenti.exe	866c81f9a2ca10a0

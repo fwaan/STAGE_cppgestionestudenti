@@ -1,0 +1,3 @@
+C:/Users/fdefelice/Documents/cpp23-gestionestudentifacile/src/build/CMakeFiles/gestione_studenti.dir
+C:/Users/fdefelice/Documents/cpp23-gestionestudentifacile/src/build/CMakeFiles/edit_cache.dir
+C:/Users/fdefelice/Documents/cpp23-gestionestudentifacile/src/build/CMakeFiles/rebuild_cache.dir
