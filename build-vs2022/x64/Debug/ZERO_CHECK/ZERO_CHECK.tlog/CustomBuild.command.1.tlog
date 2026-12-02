@@ -1,0 +1,10 @@
+^A:\LAVORO\ROBETTA\CPPGESTIONESTUDENTI\BUILD-VS2022\CMAKEFILES\F1F3B852F999FFBAB30ECE4E9C50C335\GENERATE.STAMP.RULE
+setlocal
+C:\Users\franc\scoop\apps\cmake\current\bin\cmake.exe -SA:/lavoro/robetta/cppgestionestudenti/src -BA:/lavoro/robetta/cppgestionestudenti/build-vs2022 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file A:/lavoro/robetta/cppgestionestudenti/build-vs2022/GestioneStudenti.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

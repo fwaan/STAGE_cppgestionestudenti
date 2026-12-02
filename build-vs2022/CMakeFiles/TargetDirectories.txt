@@ -1,0 +1,3 @@
+A:/lavoro/robetta/cppgestionestudenti/build-vs2022/CMakeFiles/gestione_studenti.dir
+A:/lavoro/robetta/cppgestionestudenti/build-vs2022/CMakeFiles/ALL_BUILD.dir
+A:/lavoro/robetta/cppgestionestudenti/build-vs2022/CMakeFiles/ZERO_CHECK.dir

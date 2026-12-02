@@ -17,9 +17,12 @@ class GestioneStudenti{
         mutable std::mutex mtx;
 
     public:
+    
         std::expected<void, std::string> inserisciStudente(Studente studente);
-        std::optional<std::shared_ptr<const Studente>> cercaStudente(std::string matricola);
+        std::expected<void, std::string> inserisciVoto(const std::string& matricola, int voto);
+        std::vector<std::shared_ptr<const Studente>> cercaStudenti(const std::string& frammento) const;
         std::vector<std::shared_ptr<Studente>> inline getStudenti() const { return studenti; };
         std::vector<std::pair<std::string, double>> calcolaMedie() const;
         void stampaStudenti() const;
+        std::optional<double> calcolaMediaComplessiva() const;
 };

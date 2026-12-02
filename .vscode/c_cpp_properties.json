@@ -10,7 +10,7 @@
                 "UNICODE",
                 "_UNICODE"
             ],
-            "compilerPath": "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\gcc.exe",
+            "compilerPath": "C:/Users/franc/scoop/apps/gcc/current/bin/g++.exe",
             "cStandard": "gnu23",
             "cppStandard": "c++26",
             "intelliSenseMode": "windows-gcc-x64"

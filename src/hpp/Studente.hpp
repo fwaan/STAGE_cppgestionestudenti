@@ -26,5 +26,6 @@ class Studente{
         const std::string& getMatricola() const;
         const std::vector<int>& getVoti() const;
 
+        std::expected<void, std::string> inserisciVoto(int voto);
         double calcolaMedia() const;
 };

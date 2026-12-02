@@ -31,6 +31,13 @@ const std::vector<int>& Studente::getVoti() const {
     return voti;
 }
 
+std::expected<void, std::string> Studente::inserisciVoto(int voto) {
+    if (voto < 18 || voto > 32) {
+        return std::unexpected("Voto non valido :" + std::to_string(voto));
+    }
+    voti.push_back(voto);
+    return {};
+}
 
 double Studente::calcolaMedia() const {
     if (voti.empty()) return 0.0;

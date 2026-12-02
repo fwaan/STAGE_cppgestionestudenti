@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{8583EBCB-4BA7-3BDE-B505-B8E386A359F1}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C} = {8F4DDD03-004A-3166-A0BD-4019CCD1B65C}
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194} = {99E1972F-7EE4-37DD-B8F9-8F720D1CA194}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "gestione_studenti", "gestione_studenti.vcxproj", "{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C} = {8F4DDD03-004A-3166-A0BD-4019CCD1B65C}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+		MinSizeRel|x64 = MinSizeRel|x64
+		RelWithDebInfo|x64 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8583EBCB-4BA7-3BDE-B505-B8E386A359F1}.Debug|x64.ActiveCfg = Debug|x64
+		{8583EBCB-4BA7-3BDE-B505-B8E386A359F1}.Release|x64.ActiveCfg = Release|x64
+		{8583EBCB-4BA7-3BDE-B505-B8E386A359F1}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{8583EBCB-4BA7-3BDE-B505-B8E386A359F1}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.Debug|x64.ActiveCfg = Debug|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.Debug|x64.Build.0 = Debug|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.Release|x64.ActiveCfg = Release|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.Release|x64.Build.0 = Release|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{8F4DDD03-004A-3166-A0BD-4019CCD1B65C}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.Debug|x64.ActiveCfg = Debug|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.Debug|x64.Build.0 = Debug|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.Release|x64.ActiveCfg = Release|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.Release|x64.Build.0 = Release|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{99E1972F-7EE4-37DD-B8F9-8F720D1CA194}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE068509-6A0B-34D8-8736-E9D0064296A2}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
